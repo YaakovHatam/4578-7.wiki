@@ -8,10 +8,16 @@
 
 ***
 
-## 08
-### atm 
+## 08 - atm
 tags:
 `programming`
 
-09. name: crazy dot tags: `interval`, `positions`
-10. name: movies website tags: `templates`, `loops`, `function constructor`, `replace`, `spa`, `bootstrap`
+***
+
+# 09 - crazy dot
+tags: `interval`, `positions`
+
+***
+
+# 10 - movies website 
+tags: `templates`, `loops`, `function constructor`, `replace`, `spa`, `bootstrap`
