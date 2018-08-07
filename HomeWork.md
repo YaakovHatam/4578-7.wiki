@@ -14,10 +14,10 @@ tags:
 
 ***
 
-# 09 - crazy dot
+## 09 - crazy dot
 tags: `interval`, `positions`
 
 ***
 
-# 10 - movies website 
+## 10 - movies website 
 tags: `templates`, `loops`, `function constructor`, `replace`, `spa`, `bootstrap`
