@@ -8,7 +8,11 @@ tags:
 03. g
 04. g
 05. gg
-06. g
+
+***
+
+## 06 - Chess table
+tags: `two dimensional array`, `css`, `programming`
 
 ***
 
