@@ -11,8 +11,7 @@ tags:
 
 ***
 
-## 06 - Chess table
-tags: `two dimensional array`, `css`, `programming`
+
 
 ***
 
@@ -34,3 +33,8 @@ tags: `interval`, `positions`
 
 ## 10 - movies website 
 tags: `templates`, `loops`, `function constructor`, `replace`, `spa`, `bootstrap`
+
+***
+
+## 11 - Chess table
+tags: `two dimensional array`, `css`, `programming`, `document`
